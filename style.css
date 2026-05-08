@@ -1,0 +1,82 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+  background: #222;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 50px;
+  background: #f4f4f4;
+}
+
+/* SECTIONS */
+section {
+  padding: 30px;
+}
+
+/* SKILLS */
+.skills-box span {
+  background: #eee;
+  padding: 8px;
+  margin: 5px;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+/* PROJECT */
+.project {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}
+
+/* DARK MODE FULL FIX */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark nav {
+  background: #000;
+}
+
+.dark header {
+  background: #1e1e1e;
+}
+
+.dark .project {
+  background: #1e1e1e;
+  border-color: #333;
+}
+
+.dark .skills-box span {
+  background: #333;
+}
